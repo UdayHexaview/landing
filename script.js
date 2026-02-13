@@ -114,8 +114,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const viewportWidth = viewport.offsetWidth;
       if (!viewportWidth) return;
       
-      const cardWidth = viewportWidth * 0.5 - 12; // 50% - 12px
-      const gap = 24;
+      const cardWidth = viewportWidth * 0.5 - 10; // 50% - 10px
+      const gap = 20;
       const totalCardWidth = cardWidth + gap;
       
       // Calculate offset: move by card width * index, then center
